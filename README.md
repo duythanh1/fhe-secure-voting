@@ -15,3 +15,5 @@ This is a demo project using **Zama's FHEVM** to build a secure and private voti
 ## Future work
 - Add frontend for user-friendly voting.
 - Deploy on a testnet with Zama FHEVM.
+## Contracts
+- `contracts/Voting.sol` — demo contract storing encrypted ballots and publishing an encrypted tally.
